@@ -1,10 +1,10 @@
-# 🎮 Quest Store – Game Key Marketplace
+# Quest Store – Game Key Marketplace
 
 A full-stack web application for buying and selling premium game keys. Features admin dashboard, user authentication, favorites system, shopping cart, and order management.
 
 ---
 
-## 📋 Overview
+## Overview
 
 **Quest Store** is a modern e-commerce platform built with Node.js, Express, EJS, and SQLite. The application is separated into two independent servers:
 
@@ -13,7 +13,7 @@ A full-stack web application for buying and selling premium game keys. Features 
 
 ---
 
-## 🏗️ Architecture
+## Architecture
 
 ```
 ┌─────────────────────────────────────────────────────────┐
@@ -56,7 +56,7 @@ A full-stack web application for buying and selling premium game keys. Features 
 
 ---
 
-## 🎯 Project Structure
+## Project Structure
 
 ```
 quest-store/
@@ -144,7 +144,7 @@ quest-store/
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -201,7 +201,7 @@ quest-store/
 
 ---
 
-## 🏃 Running the Application
+## Running the Application
 
 ### Option 1: Run Both Servers Together (Recommended)
 
@@ -211,8 +211,8 @@ npm run dev
 
 This starts:
 
-- 🎨 Frontend on `http://localhost:5500`
-- 📡 Backend on `http://localhost:3010`
+- Frontend on `http://localhost:5500`
+- Backend on `http://localhost:3010`
 
 ### Option 2: Run Servers Separately
 
@@ -235,7 +235,7 @@ npm run dev:frontend
 
 ---
 
-## 🌐 Available URLs
+## Available URLs
 
 ### Frontend
 
@@ -290,7 +290,7 @@ npm run dev:frontend
 
 ---
 
-## 🔐 Authentication
+## Authentication
 
 The application uses JWT (JSON Web Tokens) for authentication.
 
@@ -314,11 +314,11 @@ Email: admin@example.com
 Password: AdminPass123
 ```
 
-> ⚠️ **Change these credentials in production!**
+> **Change these credentials in production!**
 
 ---
 
-## 🗄️ Database Schema
+## Database Schema
 
 ### Users
 
@@ -404,7 +404,7 @@ Password: AdminPass123
 
 ---
 
-## 📝 npm Scripts
+## npm Scripts
 
 ```bash
 npm run dev              # Run both backend & frontend
@@ -416,7 +416,7 @@ npm test                # Run tests (if configured)
 
 ---
 
-## 🐛 Troubleshooting
+## Troubleshooting
 
 ### Issue: "Frontend showing 404 for API calls"
 
@@ -452,9 +452,9 @@ npm run seed  # Creates and populates database.sqlite
 
 ---
 
-## 🔒 Security Notes
+## Security Notes
 
-⚠️ **Before deploying to production:**
+**Before deploying to production:**
 
 1. Change `JWT_SECRET` in `.env`
 2. Update default admin credentials
@@ -467,7 +467,7 @@ npm run seed  # Creates and populates database.sqlite
 
 ---
 
-## 📚 API Documentation
+## API Documentation
 
 ### POST /api/users/login
 
@@ -514,13 +514,13 @@ npm run seed  # Creates and populates database.sqlite
 
 ---
 
-## 📄 License
+## License
 
 ISC License - Feel free to use for personal or commercial projects.
 
 ---
 
-## 👤 Author & Team dev
+## Author & Team dev
 
 **Max Natchanon** (Techlead & Dev & Project Manager)
 **First Poorinut** (Backend Dev & Supporter Frontend)
@@ -529,13 +529,13 @@ ISC License - Feel free to use for personal or commercial projects.
 
 ---
 
-## 🤝 Contributing
+## Contributing
 
 Contributions are welcome! Feel free to submit issues and pull requests.
 
 ---
 
-## 📞 Support
+## Support
 
 For issues or questions:
 
